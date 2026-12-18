@@ -23,6 +23,7 @@ This project is dedicated to the LocalLLM implementation — a local LLM that ru
 
 **Languages**
 - C++ — tray icon and auth shell
+- Java - GUI and interactivity
 - Python — GUI, model handling, and inference
 - SQL (SQLite) — local memory and database storage, referenced when needed
 

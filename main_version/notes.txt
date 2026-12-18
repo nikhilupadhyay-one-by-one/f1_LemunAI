@@ -1,0 +1,7 @@
+GUI NOTES
+
+fetch CPU,GPU,NPU,RAM usage by the application itself - should show the name
+create a task bar window - we dont know how to - learn it
+next steps.
+
+add auto update - we just learned github tags - time to know how to use it and enable auto update on applications.
